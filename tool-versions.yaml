@@ -2,12 +2,12 @@
 # Renovate keeps these current via a custom manager (configured in the CI increment).
 tools:
   # renovate: datasource=github-releases depName=kubernetes/kubernetes
-  kubectl: v1.37.2
+  kubectl: v1.37.4
   # renovate: datasource=github-releases depName=helm/helm
-  helm: v4.3.2
+  helm: v4.3.3
   # renovate: datasource=github-releases depName=getsops/sops
   sops: v3.13.3
   # renovate: datasource=github-releases depName=FiloSottile/age
-  age: v1.3.2
+  age: v1.4.0
   # renovate: datasource=github-releases depName=smallstep/cli
   step: v0.31.0
