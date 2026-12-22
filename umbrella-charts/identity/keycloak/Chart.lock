@@ -1,9 +1,9 @@
 dependencies:
 - name: keycloakx
   repository: https://codecentric.github.io/helm-charts
-  version: 7.4.0
+  version: 7.4.1
 - name: keycloak-operator
   repository: https://epam.github.io/edp-helm-charts/stable
   version: 1.36.0
-digest: sha256:1923d4495bb8b67410c53bc831bbaa27272b4e8f9202b94dcdee37a105d9b072
-generated: "2026-11-13T13:30:09.041652439Z"
+digest: sha256:45176437f1c0a0bbc5fe74a74de8afbcd2dacbe76ee623de29aa96e1119e4eb0
+generated: "2026-12-22T03:11:23.920536767Z"
