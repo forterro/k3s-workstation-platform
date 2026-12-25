@@ -4,6 +4,6 @@ dependencies:
   version: 7.4.1
 - name: keycloak-operator
   repository: https://epam.github.io/edp-helm-charts/stable
-  version: 1.36.0
-digest: sha256:45176437f1c0a0bbc5fe74a74de8afbcd2dacbe76ee623de29aa96e1119e4eb0
-generated: "2026-12-22T03:11:23.920536767Z"
+  version: 1.37.0
+digest: sha256:fc8944509fcb11c606e7b5996788b091eae8c38f64dbe784664d3c7e438be6ff
+generated: "2026-12-25T03:11:43.50648625Z"
